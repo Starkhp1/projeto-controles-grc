@@ -4,7 +4,7 @@ Projeto de estudo de Pedro Henrique Gomes e Silva. Uma única base de controles 
 
 **Os dados são 100% fictícios.** É um projeto educacional de portfólio, não experiência profissional nem dado de empresa real. Foi feito com apoio de IA (Claude) como tutor e na montagem de scripts e do dashboard.
 
-![Dashboard, página Visão geral, em 21/12/2026](02-powerbi/dashboard-visao-geral.png)
+![Dashboard, página Visão geral, em 22/12/2026](02-powerbi/dashboard-visao-geral.png)
 
 ![Dashboard, página Pendências, em 22/12/2026](02-powerbi/dashboard-pendencias.png)
 
